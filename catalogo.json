@@ -8,7 +8,7 @@
     "esOficial": true
   },
   {
-    "titulo": "Cambiar bombilla cruce",
+    "titulo": "Tensar cadena",
     "url": "https://youtube.comv2",
     "tipo": "Moto",
     "marca": "Voge",
@@ -16,27 +16,11 @@
     "esOficial": true
   },
   {
-    "titulo": "Revisar presión neumáticos",
+    "titulo": "Batería",
     "url": "https://facebook.comv3",
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
-    "esOficial": true
-  },
-  {
-    "titulo": "Tensar cadena",
-    "url": "https://youtube.comv4",
-    "tipo": "Coche",
-    "marca": "Yamaha",
-    "modelo": "MT-07",
-    "esOficial": true
-  },
-  {
-    "titulo": "Limpiar filtro de desagüe",
-    "url": "https://youtube.comv5",
-    "tipo": "Lavadora",
-    "marca": "Bosch",
-    "modelo": "Serie 6",
     "esOficial": true
   }
 ]
