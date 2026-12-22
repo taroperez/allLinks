@@ -54,5 +54,13 @@
     "marca": "BMW",
     "modelo": "700GS",
     "esOficial": true
+  },
+  {
+    "titulo": "Batería",
+    "url": "https://facebook.comv356",
+    "tipo": "Moto",
+    "marca": "BMW",
+    "modelo": "700GS",
+    "esOficial": true
   }
 ]
