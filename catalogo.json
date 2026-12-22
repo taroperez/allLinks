@@ -30,5 +30,21 @@
     "marca": "Voge",
     "modelo": "900DSX",
     "esOficial": true
+  },
+  {
+    "titulo": "Batería",
+    "url": "https://facebook.comv4",
+    "tipo": "Moto",
+    "marca": "Voge",
+    "modelo": "625DSX",
+    "esOficial": true
+  },
+  {
+    "titulo": "Batería",
+    "url": "https://facebook.comv5",
+    "tipo": "Moto",
+    "marca": "BMW",
+    "modelo": "800GS",
+    "esOficial": true
   }
 ]
