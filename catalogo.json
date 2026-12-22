@@ -46,5 +46,13 @@
     "marca": "BMW",
     "modelo": "800GS",
     "esOficial": true
+  },
+  {
+    "titulo": "Batería",
+    "url": "https://facebook.comv3",
+    "tipo": "Moto",
+    "marca": "BMW",
+    "modelo": "700GS",
+    "esOficial": true
   }
 ]
