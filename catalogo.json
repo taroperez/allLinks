@@ -5,7 +5,8 @@
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/12/2026"
   },
   {
     "titulo": "Cambio de aceite y filtro",
@@ -13,7 +14,8 @@
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/12/2026"
   },
   {
     "titulo": "Tensar cadena",
@@ -21,7 +23,8 @@
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/12/2025"
   },
   {
     "titulo": "Batería",
@@ -29,7 +32,8 @@
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "26/12/2026"
   },
   {
     "titulo": "Batería",
@@ -37,7 +41,8 @@
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "625DSX",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "28/12/2026"
   },
   {
     "titulo": "Batería",
@@ -45,7 +50,8 @@
     "tipo": "Moto",
     "marca": "BMW",
     "modelo": "800GS",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/12/2026"
   },
   {
     "titulo": "Batería",
@@ -53,7 +59,8 @@
     "tipo": "Moto",
     "marca": "BMW",
     "modelo": "700GS",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/12/2026"
   },
   {
     "titulo": "Batería",
@@ -61,6 +68,7 @@
     "tipo": "Moto",
     "marca": "BMW",
     "modelo": "700GS",
-    "esOficial": true
+    "esOficial": true,
+    "fecha": "23/10/2026"
   }
 ]
