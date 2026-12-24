@@ -27,6 +27,24 @@
     "fecha": "24/12/2026"
   },
   {
+    "titulo": "Regular suspensión",
+    "url": "https://www.youtube.com/watch?v=0VSCNP1-WP4",
+    "tipo": "Moto",
+    "marca": "Voge",
+    "modelo": "900DSX",
+    "esOficial": true,
+    "fecha": "24/12/2026"
+  },
+  {
+    "titulo": "Reset servicio",
+    "url": "https://www.youtube.com/watch?v=ZTDpnkKlErA",
+    "tipo": "Moto",
+    "marca": "Voge",
+    "modelo": "900DSX",
+    "esOficial": true,
+    "fecha": "24/12/2026"
+  },
+  {
     "titulo": "Instalar guardabarro trasero flotante",
     "url": "https://www.youtube.com/watch?v=mqbLnCRUM5g",
     "tipo": "Moto",
@@ -41,6 +59,15 @@
     "tipo": "Moto",
     "marca": "BMW",
     "modelo": "F850GS",
+    "esOficial": true,
+    "fecha": "24/12/2025"
+  },
+  {
+    "titulo": "Engrasar cable del embrague",
+    "url": "https://www.youtube.com/watch?v=Qsaho2bOf20",
+    "tipo": "Moto",
+    "marca": "Todas",
+    "modelo": "Todos",
     "esOficial": true,
     "fecha": "24/12/2025"
   }
