@@ -9,66 +9,39 @@
     "fecha": "23/12/2026"
   },
   {
-    "titulo": "Cambio de aceite y filtro",
-    "url": "https://youtube.comv1",
+    "titulo": "Montar supresor de escape",
+    "url": "https://youtu.be/OHKkpZSh588",
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
     "esOficial": true,
-    "fecha": "23/12/2026"
+    "fecha": "24/12/2026"
   },
   {
-    "titulo": "Tensar cadena",
-    "url": "https://youtube.comv2",
+    "titulo": "Regular luces",
+    "url": "https://www.youtube.com/watch?v=APcGuF8q56E",
     "tipo": "Moto",
     "marca": "Voge",
     "modelo": "900DSX",
     "esOficial": true,
-    "fecha": "23/12/2025"
+    "fecha": "24/12/2026"
   },
   {
-    "titulo": "Batería",
-    "url": "https://facebook.comv3",
-    "tipo": "Moto",
-    "marca": "Voge",
-    "modelo": "900DSX",
-    "esOficial": true,
-    "fecha": "26/12/2026"
-  },
-  {
-    "titulo": "Batería",
-    "url": "https://facebook.comv3",
-    "tipo": "Moto",
-    "marca": "Voge",
-    "modelo": "625DSX",
-    "esOficial": true,
-    "fecha": "28/12/2026"
-  },
-  {
-    "titulo": "Batería",
-    "url": "https://facebook.comv3",
+    "titulo": "Instalar guardabarro trasero flotante",
+    "url": "https://www.youtube.com/watch?v=mqbLnCRUM5g",
     "tipo": "Moto",
     "marca": "BMW",
-    "modelo": "800GS",
+    "modelo": "F850",
     "esOficial": true,
-    "fecha": "23/12/2026"
+    "fecha": "24/12/2025"
   },
   {
-    "titulo": "Batería",
-    "url": "https://facebook.comv3",
+    "titulo": "Cambio de aceite",
+    "url": "https://www.youtube.com/watch?v=o_s5_frzMK8",
     "tipo": "Moto",
     "marca": "BMW",
-    "modelo": "700GS",
+    "modelo": "F850",
     "esOficial": true,
-    "fecha": "23/12/2026"
-  },
-  {
-    "titulo": "Batería",
-    "url": "https://facebook.comv356",
-    "tipo": "Moto",
-    "marca": "BMW",
-    "modelo": "700GS",
-    "esOficial": true,
-    "fecha": "23/10/2026"
+    "fecha": "24/12/2025"
   }
 ]
